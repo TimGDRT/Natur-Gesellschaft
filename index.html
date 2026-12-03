@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Forschertagebuch - Medien</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bungee&family=Caveat:wght@500;700&family=Nunito:wght@400;700;800&display=swap">
+<style>
+  body { margin: 0; }
+  a { color: #7f2a2f; }
+  a:hover { color: #5a1d21; }
+  .page { min-height: 100vh; box-sizing: border-box; padding: 3rem 1.25rem 4rem; font-family: Nunito, sans-serif; color: #2a1a0e; background-color: #c8a47c; background-image: repeating-linear-gradient(37deg, rgba(255,255,255,.05) 0 2px, transparent 2px 7px); }
+  .wrap { max-width: 960px; margin: 0 auto; display: flex; flex-direction: column; gap: 2rem; }
+  .intro { background: #fffdf6; padding: 2rem 2rem 1.75rem; box-shadow: 6px 10px 24px rgba(0,0,0,.22); transform: rotate(-1deg); border-left: 4px solid #e8a3a3; background-image: repeating-linear-gradient(#fffdf6 0 31px, #b9d3e8 31px 32px); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.5rem; }
+  .card { display: block; text-decoration: none; padding: 1.5rem; }
+  .card:hover { filter: brightness(1.03); }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="wrap">
+    <div class="intro">
+      <div style="font-family: Caveat; font-size: 1.6rem; color: #7f2a2f">Tim Goedert · BScE-361 · WS 2026/27</div>
+      <h1 style="margin: .25rem 0 .5rem; font-family: Bungee; font-size: clamp(2rem, 6vw, 3.5rem); line-height: 1.05">Forschertagebuch - Medien</h1>
+      <p style="margin: 0; font-size: 1.05rem; line-height: 1.6; max-width: 640px">Hier liegen die Videos und Audioaufnahmen, die sich nicht ausdrucken lassen. Die QR-Codes im Tagebuch führen direkt zur passenden Seite.</p>
+    </div>
+
+    <div class="grid">
+      <a class="card" href="e1.html" style="color: #1d3c25; background: #e7eedc; border: 3px solid #2f5d3a; box-shadow: 6px 6px 0 #2f5d3a; transform: rotate(-1deg)">
+        <div style="font-family: Caveat; font-size: 1.4rem">Eintrag 1 · Mensch und Natur</div>
+        <div style="font-family: Bungee; font-size: 1.5rem; margin: .25rem 0">Die Greif-Hand</div>
+        <div style="font-size: .95rem">Video 1.4: Die gebastelte Hand hebt eine Flasche hoch. →</div>
+      </a>
+      <a class="card" href="e3.html" style="color: #2a2418; background: #f4ecd6; border: 3px solid #c0392b; box-shadow: 6px 6px 0 #c0392b; transform: rotate(1deg)">
+        <div style="font-family: Caveat; font-size: 1.4rem; color: #a8322a">Eintrag 3 · Raum</div>
+        <div style="font-family: Bungee; font-size: 1.5rem; margin: .25rem 0">Puzzle lösen</div>
+        <div style="font-size: .95rem">Video 3.5: So wird ein Raum-Puzzle gelöst. →</div>
+      </a>
+      <div style="background: rgba(255,255,255,.55); padding: 1.5rem; border: 3px dashed #2a1a0e; display: flex; flex-direction: column; justify-content: center">
+        <div style="font-family: Bungee; font-size: 1.2rem">Bald mehr</div>
+        <div style="font-family: Caveat; font-size: 1.4rem; line-height: 1.2">Audio und Video zu weiteren Einträgen kommen hier dazu.</div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>
